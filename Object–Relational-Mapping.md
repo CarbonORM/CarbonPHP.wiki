@@ -10,10 +10,10 @@ Writing sql in code is a long process which is hard to maintain over time. C6 au
 The command line interface is used to generate and regenerate bindings.
 
 ```bash
-php index.php rest
+php index.php restbuilder
 ```
 
-You may append the "-help" flag to see a full list or options.
+You may append the "-help" flag to see a complete list of options.
 
 
 
