@@ -1,4 +1,4 @@
-# The Websocket Protocol
+# The WebSocket Protocol
 
 Websockets offer realtime persistent communication. CarbonPHP offers a realtime WebSocket server that can be Overridden to support your needs. View [how to setup CarbonPHP at CarbonORM.dev](http://localhost:3000/#/documentation/CarbonPHP/).
 
@@ -8,7 +8,7 @@ You can start a websocket server with default configurations using the command. 
 php index.php websocket
 ```
 
-## Configuration and Command Line Arguments 
+# Configuration and Command Line Arguments 
 
 Refer to [CarbonORM.dev](CarbonORM.dev](http://localhost:3000/#/documentation/CarbonPHP/) for full setup configuration.
 
@@ -41,7 +41,7 @@ RewriteCond %{HTTP:Upgrade} websocket [NC]
 RewriteRule ^/?(.*) ws://127.0.0.1:8888/$1  [P,L,E=noconntimeout:1,E=noabort:1]
 ```
 
-## Customization and Overrides
+# Customization and Overrides
 
 The PHP code snippet you provided defines two static properties in a class, both of which are intended to hold callbacks – functions that can be called at a later point in the execution of the program. Let's break down each property:
 
