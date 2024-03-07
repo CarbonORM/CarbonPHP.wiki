@@ -1,4 +1,4 @@
-## MVC 
+## Removed Notice
 
 The MVC pattern is a software design pattern that separates the representation of information from the user's interaction with it. The model consists of application data and business rules, and the controller mediates input, converting it to commands for the model or view. The view renders presentation of the model in a particular format.
 
