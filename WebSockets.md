@@ -10,7 +10,7 @@ php index.php websocket
 
 # Configuration and Command Line Arguments 
 
-Refer to [CarbonORM.dev](CarbonORM.dev](http://localhost:3000/#/documentation/CarbonPHP/) for full setup configuration.
+Refer to [CarbonORM.dev](https://CarbonORM.dev/) for full setup configuration.
 
 ```php
 public static function configuration(): array
