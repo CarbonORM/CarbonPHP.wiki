@@ -1,3 +1,4 @@
+# Why Composer?
 Composer is required to load CarbonPHP. If you need to install CarbonPHP [view the setup guide here](https://carbonorm.dev/#/documentation/CarbonPHP/).
 
 
