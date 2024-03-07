@@ -30,7 +30,7 @@ which would give full rest access to any generated tables.
 
 
 # Examples
-## Access Control with Delegated Administration
+## Access Control Identity Management with Delegated Administration
 ## Data Retention
 ## Session Management
 
