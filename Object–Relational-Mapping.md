@@ -16,23 +16,7 @@ php index.php rest
 You may append the "-help" flag to see a full list or options.
 
 
-Overview
 
-0) Examples
-1) Requirements
-2) Internal API
-3) External API
-4) Validation Functions
-    - Restful
-      1) Column Regular Expressions
-      2) Filter Every Request
-      3) Filter Specific Request Methods
-      4) Column Specific Filters
-    - Internal
-      1) Access Control with Delegated Administration
-5) Data Retention
-6) Session Management
-7) Entity 
 
 # Requirements
 
@@ -45,7 +29,12 @@ which would give full rest access to any generated tables.
 
 
 
-# Entity System
+# Examples
+## Access Control with Delegated Administration
+## Data Retention
+## Session Management
+
+## Entity System
 
 Popular in game development the entity system is C6's bread and butter. In short: it allows us to relate any table to 
 any other table in a meaningful way where cascade delete will still work. To clarify, if you have a locations table, you 
@@ -80,7 +69,15 @@ system. I Typically would recommend giving each table a primary key, with it poi
 you will notice when pk will not be use due to your own systems needs and relations. It doesn't hurt to have it in 
 development, however overtime it's best to optimise where possible.
 
-
+## Internal API
+## External API
+# Validation Functions
+## Restful
+## Column Regular Expressions
+## Filter Every Request
+## Filter Specific Request Methods
+## Column Specific Filters
+### Internal
 
 
 # References
