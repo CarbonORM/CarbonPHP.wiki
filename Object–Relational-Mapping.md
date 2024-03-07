@@ -36,11 +36,7 @@ which would give full rest access to any generated tables.
 
 ## Entity System
 
-Popular in game development the entity system is C6's bread and butter. In short: it allows us to relate any table to 
-any other table in a meaningful way where cascade delete will still work. To clarify, if you have a locations table, you 
-might want to use that for user images uploaded, and shipping address for your customer. When that photo, or user, gets 
-deleted you would want wall relations to that entity (the user or picture) to be delete. Another example would be a 
-'like button'. This could be stuck to any entity. I like the person, location, organization, photo, ect...
+Popular in [game development](https://en.wikipedia.org/wiki/Entity_component_system) the [entity system](https://stackoverflow.com/questions/8112831/implementing-comments-and-likes-in-database/8113064#8113064) is C6's bread and butter. In short: it allows us to relate any table to any other table in a meaningful way where cascade delete will still work. To clarify, if you have a locations table, you might want to use that for user images uploaded, and shipping address for your customer. When that photo, or user, gets deleted you would want wall relations to that entity (the user or picture) to be delete. Another example would be a 'like button'. This could be stuck to any entity. I like the person, location, organization, photo, ect...
 
 The way C6 achieves this system in mysql is simple. We have a master table called 'carbons', which contains every primary 
 key in the schema. Actually, every primary key will be generated with this table and then only referenced through 
